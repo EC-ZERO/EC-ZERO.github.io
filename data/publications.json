@@ -1,6 +1,16 @@
 [
   {
     "year": "2026",
+    "title": "Hydrogen Peroxide Electrosynthesis via Acid Shuttling in a Porous Solid Electrolyte Reactor",
+    "authors": "Lin, X., Tannesia, L., Elouarzaki, K., Wu, T.*, & Xu, Z. J.",
+    "journal": "Energy & Environmental Science",
+    "doi": "10.1039/D6EE03855G",
+    "link": "https://doi.org/10.1039/D6EE03855G",
+    "image": "/images/publications/ees_26.webp",
+    "highlight": false
+  },
+  {
+    "year": "2026",
     "title": "Ammonia Splitting with Electrode Alternating for Durable Hydrogen Production",
     "authors": "Wu, T.*, Dai, C., Zhang, Y., Liu, Y., Wu, Q., Elouarzaki, K., Meng, F., Lin, X., Wu, M., Fisher, A. C., & Xu, Z.",
     "journal": "Nature Catalysis",
